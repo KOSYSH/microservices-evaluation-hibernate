@@ -1,0 +1,7 @@
+target/
+.idea/
+*.iml
+*.log
+**/hibernate.local.cfg.xml
+.env
+data/
